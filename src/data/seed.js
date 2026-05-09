@@ -1,0 +1,21 @@
+export const SEED_PROPERTIES = [
+  { id: 'p1', hostId: 'host1', title: 'Coastal Stone Villa', location: 'Santorini, Greece', price: 320, guests: 6, beds: 3, baths: 2, type: 'Villa', rating: 4.9, reviews: 87, image: 'https://images.unsplash.com/photo-1570213489059-0aac6626cade?w=800&q=80', amenities: ['Pool', 'WiFi', 'Kitchen', 'Sea View', 'Air Conditioning'], description: 'Perched on the caldera cliffs, this stunning villa offers panoramic views of the Aegean Sea. Wake up to breathtaking sunsets and enjoy your private infinity pool.' },
+  { id: 'p2', hostId: 'host1', title: 'Alpine Chalet Retreat', location: 'Zermatt, Switzerland', price: 480, guests: 8, beds: 4, baths: 3, type: 'Chalet', rating: 4.8, reviews: 64, image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80', amenities: ['Fireplace', 'Hot Tub', 'WiFi', 'Kitchen', 'Ski-in/Ski-out'], description: 'A traditional Swiss chalet with modern luxury. Steps from the ski slopes with the Matterhorn as your backdrop.' },
+  { id: 'p3', hostId: 'host2', title: 'Tropical Bamboo House', location: 'Ubud, Bali', price: 185, guests: 4, beds: 2, baths: 2, type: 'House', rating: 4.95, reviews: 142, image: 'https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80', amenities: ['Pool', 'WiFi', 'Breakfast', 'Garden', 'Yoga Deck'], description: 'Immerse yourself in Balinese culture in this stunning bamboo architecture home. Surrounded by rice paddies with daily breakfast and a private pool.' },
+  { id: 'p4', hostId: 'host2', title: 'Desert Dome Experience', location: 'Wadi Rum, Jordan', price: 220, guests: 2, beds: 1, baths: 1, type: 'Unique', rating: 4.85, reviews: 53, image: 'https://images.unsplash.com/photo-1599982890978-56b0e9fad8c5?w=800&q=80', amenities: ['Stargazing', 'Breakfast', 'WiFi', 'Guided Tours'], description: 'Sleep under the stars in a transparent dome in the Wadi Rum desert. An otherworldly experience with guided camel rides and traditional Bedouin dinners.' },
+  { id: 'p5', hostId: 'host1', title: 'Parisian Haussmann Flat', location: 'Paris, France', price: 275, guests: 3, beds: 2, baths: 1, type: 'Apartment', rating: 4.7, reviews: 198, image: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80', amenities: ['WiFi', 'Kitchen', 'Washer', 'Balcony', 'Metro Access'], description: 'Classic Parisian elegance in a beautifully restored 19th century apartment. Herringbone floors, marble fireplace, and Eiffel Tower views from the balcony.' },
+  { id: 'p6', hostId: 'host2', title: 'Lakeside Cabin in the Pines', location: 'Lake Tahoe, USA', price: 340, guests: 6, beds: 3, baths: 2, type: 'Cabin', rating: 4.88, reviews: 112, image: 'https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800&q=80', amenities: ['Lakefront', 'Kayaks', 'Fireplace', 'WiFi', 'Kitchen', 'Hot Tub'], description: 'A gorgeous lakefront cabin with private dock and kayaks. Perfect for summer swimming or winter ski trips to nearby resorts.' },
+]
+export const SEED_USERS = [
+  { id: 'host1', name: 'Elena Vasquez', email: 'elena@stay.com', password: 'host123', role: 'host', avatar: 'EV', joined: '2021-03-15', bio: 'Passionate host with properties across Europe.' },
+  { id: 'host2', name: 'Marcus Chen', email: 'marcus@stay.com', password: 'host123', role: 'host', avatar: 'MC', joined: '2020-11-08', bio: 'World traveler turned host.' },
+  { id: 'user1', name: 'Sophie Laurent', email: 'sophie@stay.com', password: 'user123', role: 'guest', avatar: 'SL', joined: '2022-07-20', bio: 'Adventure seeker and food lover.' },
+]
+export const SEED_BOOKINGS = [
+  { id: 'b1', propertyId: 'p1', guestId: 'user1', checkIn: '2026-06-10', checkOut: '2026-06-17', guests: 4, total: 2240, status: 'confirmed', bookedAt: '2026-05-01' },
+  { id: 'b2', propertyId: 'p3', guestId: 'user1', checkIn: '2026-07-05', checkOut: '2026-07-12', guests: 2, total: 1295, status: 'confirmed', bookedAt: '2026-05-03' },
+]
+export const SEED_REVIEWS = [
+  { id: 'r1', propertyId: 'p1', guestId: 'user1', guestName: 'Sophie L.', rating: 5, comment: 'Absolutely magical stay! The views were incredible and Elena was the perfect host.', date: '2026-04-20' },
+  { id: 'r2', propertyId: 'p3', guestId: 'user1', guestName: 'Sophie L.', rating: 5, comment: 'Bali dreams came true. The bamboo house is even more beautiful in person.', date: '2026-03-15' },
+]
